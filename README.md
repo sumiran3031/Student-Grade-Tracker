@@ -145,16 +145,16 @@ Expected output:
 
 ## Screenshots
 ### Main Menu
-![Main Menu](screenshots/main-menu.png)
+![Main Menu](Screenshots/main-menu.png)
 
 ### Add Student
-![Add Student](screenshots/add-student.png)
+![Add Student](Screenshots/add-student.png)
 
 ### Student Profile
-![Student Profile](screenshots/student-profile.png)
+![Student Profile](Screenshots/student-profile.png)
 
 ### Class Report
-![Class Report](screenshots/class-report.png)
+![Class Report](Screenshots/class-report.png)
 ---
 
 ## Design Decisions
